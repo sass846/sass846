@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hi, I'm Sasi Kiran 👋
 
+I'm a final-year student at **IIT Guwahati**, focused on **backend and systems engineering**.
+
+I mostly work on **backend services**, **real-time systems**, and **databases**, and enjoy digging into systems and performance problems.
+
+Pinned repos below show some of the projects I've worked on.
 <!--
 **sass846/sass846** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
